@@ -156,6 +156,85 @@
   </td>
 </tr>
 			  
+<tr onmouseout="justmlps_stop()" onmouseover="justmlps_start()">
+  <td style="padding:20px;width:25%;vertical-align:middle">
+    <div class="one">
+      <div class="two" id="justmlps_image"></div>
+      <img src="images/justmlps.png" width="100%" alt="Just MLPs">
+    </div>
+    <script type="text/javascript">
+      function justmlps_start() {
+        document.getElementById('justmlps_image').style.opacity = "1";
+      }
+
+      function justmlps_stop() {
+        document.getElementById('justmlps_image').style.opacity = "0";
+      }
+
+      justmlps_stop();
+    </script>
+  </td>
+
+  <td style="padding:20px;width:75%;vertical-align:middle">
+    <a href="https://arxiv.org/abs/2609.34972">
+      <span class="papertitle">
+        Just MLPs: Efficient Visual State Reconstruction for Multimodal Language Models
+      </span>
+    </a>
+
+    <br>
+
+    <a href="https://kyrielei.github.io/">
+      Jingdi Lei
+    </a>,
+
+    <a href="https://lijunxian111.github.io/">
+      <strong>Junxian Li</strong>
+    </a>,
+
+    <a href="https://trotsky1997.github.io/">
+      Di Zhang
+    </a>,
+
+    <a href="https://scholar.google.com/citations?user=yDlO-N8AAAAJ">
+      Zhanqiu Zhang
+    </a>,
+
+    <a href="https://yiwenguo.github.io/">
+      Yiwen Guo
+    </a>,
+
+    <a href="https://soujanyaporia.github.io/">
+      Soujanya Poria
+    </a>
+
+    <br>
+
+    <em>ICLR, 2027</em>
+
+    <br>
+
+    <a href="https://arxiv.org/abs/2609.34972">arXiv</a>
+    /
+    <a href="https://huggingface.co/huaXiaKyrie/delta-Vision-Embedding-Adapter">model</a>
+    /
+	<a href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user=U-b_eXkAAAAJ&citation_for_view=U-b_eXkAAAAJ:nPT8s1NX_-sC"><img src="https://img.shields.io/endpoint?logo=Google%20Scholar&url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Flijunxian111%2Flijunxian111.github.io@google-scholar-stats%2FU-b_eXkAAAAJ:nPT8s1NX_-sC_shieldsio.json&labelColor=ffffff&color=5383ec&style=plastic&label=Citations"></a>
+    <a href="https://github.com/declare-lab/delta-Vision">
+      <img
+        src="https://img.shields.io/github/stars/declare-lab/delta-Vision?style=social"
+        alt="GitHub stars">
+    </a>
+
+    <p></p>
+
+    <p>
+      We propose &delta;-Vision, a lightweight MLP-based framework that
+      reconstructs layer-wise visual states, reducing MLLM computation
+      while preserving all visual tokens for text retrieval.
+    </p>
+  </td>
+</tr>
+			  
 	<tr onmouseout="G2TR_stop()" onmouseover="G2TR_start()">
       <td style="padding:20px;width:25%;vertical-align:middle">
         <div class="one">
