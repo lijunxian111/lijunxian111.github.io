@@ -29,7 +29,7 @@ jobs:
       - name: Fetch citation data from SerpApi
         env:
           GOOGLE_SCHOLAR_ID: "U-b_eXkAAAAJ"
-          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+          SERPAPI_KEY: "353007e66a704757f4f0391640f2c71663bea698960155e4828a8bec8597dffa"
         run: python -u google_scholar_crawler/main.py
 
       - name: Checkout citation data branch
