@@ -2,8 +2,8 @@
   "scholar_id": "U-b_eXkAAAAJ",
   "name": "Junxian Li",
   "affiliation": "Shanghai Jiao Tong University",
-  "citedby": 619,
-  "updated": "2026-12-31T16:28:46.448105+00:00",
+  "citedby": 621,
+  "updated": "2027-01-01T16:45:20.531819+00:00",
   "source": "SerpApi Google Scholar Author API",
   "pages_read": 1,
   "publications": {
@@ -15,7 +15,7 @@
         "citation": "AAAI 2025, 415-423, 2025",
         "pub_year": "2025"
       },
-      "num_citations": 173,
+      "num_citations": 174,
       "pub_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=U-b_eXkAAAAJ&pagesize=100&citation_for_view=U-b_eXkAAAAJ:IaI1MmNe2tcC",
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9634653612235215913,582964690013203440,14443278404691139862,15879890484287452903,17573963382195146808,16886089645827157875,10793389796733090026,9728408332833529018"
     },
@@ -163,6 +163,18 @@
       "pub_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=U-b_eXkAAAAJ&pagesize=100&citation_for_view=U-b_eXkAAAAJ:_B80troHkn4C",
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11957476139717320539"
     },
+    "U-b_eXkAAAAJ:RtRctb2lSbAC": {
+      "author_pub_id": "U-b_eXkAAAAJ:RtRctb2lSbAC",
+      "bib": {
+        "title": "Fewer Tokens, More Self-Teaching: On-Policy Self-Distillation for Extreme Visual Token Reduction",
+        "author": "J Li, R Yang, T Zhang, T Xu, W Dong, Y Zhang",
+        "citation": "ICLR 2027, 2026",
+        "pub_year": "2026"
+      },
+      "num_citations": 8,
+      "pub_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=U-b_eXkAAAAJ&pagesize=100&citation_for_view=U-b_eXkAAAAJ:RtRctb2lSbAC",
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15280310913880190926"
+    },
     "U-b_eXkAAAAJ:Ri6SYOTghG4C": {
       "author_pub_id": "U-b_eXkAAAAJ:Ri6SYOTghG4C",
       "bib": {
@@ -174,18 +186,6 @@
       "num_citations": 8,
       "pub_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=U-b_eXkAAAAJ&pagesize=100&citation_for_view=U-b_eXkAAAAJ:Ri6SYOTghG4C",
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3494204740797458691,15502227479756139590,438907579058953003"
-    },
-    "U-b_eXkAAAAJ:RtRctb2lSbAC": {
-      "author_pub_id": "U-b_eXkAAAAJ:RtRctb2lSbAC",
-      "bib": {
-        "title": "Fewer Tokens, More Self-Teaching: On-Policy Self-Distillation for Extreme Visual Token Reduction",
-        "author": "J Li, R Yang, T Zhang, T Xu, W Dong, Y Zhang",
-        "citation": "ICLR 2027, 2026",
-        "pub_year": "2026"
-      },
-      "num_citations": 7,
-      "pub_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=U-b_eXkAAAAJ&pagesize=100&citation_for_view=U-b_eXkAAAAJ:RtRctb2lSbAC",
-      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15280310913880190926"
     },
     "U-b_eXkAAAAJ:oNZyr7d5Mn4C": {
       "author_pub_id": "U-b_eXkAAAAJ:oNZyr7d5Mn4C",
