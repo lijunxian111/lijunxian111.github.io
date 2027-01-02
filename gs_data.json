@@ -2,8 +2,8 @@
   "scholar_id": "U-b_eXkAAAAJ",
   "name": "Junxian Li",
   "affiliation": "Shanghai Jiao Tong University",
-  "citedby": 621,
-  "updated": "2027-01-01T16:45:20.531819+00:00",
+  "citedby": 622,
+  "updated": "2027-01-02T15:23:44.746383+00:00",
   "source": "SerpApi Google Scholar Author API",
   "pages_read": 1,
   "publications": {
@@ -27,7 +27,7 @@
         "citation": "CVPR 2025, 9050-9061, 2025",
         "pub_year": "2025"
       },
-      "num_citations": 93,
+      "num_citations": 94,
       "pub_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=U-b_eXkAAAAJ&pagesize=100&citation_for_view=U-b_eXkAAAAJ:zA6iFVUQeVQC",
       "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=11052577627621167889,11833975226063430218,1777895524227060425,6275232934511309324"
     },
@@ -185,7 +185,7 @@
       },
       "num_citations": 8,
       "pub_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=U-b_eXkAAAAJ&pagesize=100&citation_for_view=U-b_eXkAAAAJ:Ri6SYOTghG4C",
-      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3494204740797458691,15502227479756139590,438907579058953003"
+      "citedby_url": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5610706759057723932,15502227479756139590,438907579058953003"
     },
     "U-b_eXkAAAAJ:oNZyr7d5Mn4C": {
       "author_pub_id": "U-b_eXkAAAAJ:oNZyr7d5Mn4C",
